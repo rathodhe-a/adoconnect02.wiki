@@ -24,7 +24,6 @@ To run an application, you must purchase computing, storage, and hardware. Cloud
 3. Repos
 
 ChatGPT
-![image](https://github.com/rathodhe-a/adoconnect02/assets/96012693/3517a0f3-5eb2-4f79-8325-6619de5b495d)
 
 What is azure synapse analytics 
 ChatGPT
