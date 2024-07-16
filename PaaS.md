@@ -24,22 +24,22 @@ Try running the subscribe and then publish code and you should be able to receiv
 * Use cases?
 
 `
-- Chat applications
-- IoT applications
-- Real time broadcasting
-- Stock market app & data streaming
+Chat applications
+IoT applications
+Real time broadcasting
+Stock market app & data streaming
 `
 
 * High availability?
 
 `
-- Web pubsub is a regional service however this can be replicated to other regions in premium version.
+Web pubsub is a regional service however this can be replicated to other regions in premium version.
 `
 
 * How Backup is managed?
 
 `
-- Since it's a PaaS service, it can be recreated with the same name if deleted. However, connection string needs to be replaced in application.
+Since it's a PaaS service, it can be recreated with the same name if deleted. However, connection string needs to be replaced in application.
 `
 
 * How to check the logs?
@@ -50,21 +50,21 @@ Try running the subscribe and then publish code and you should be able to receiv
 * Monitoring?
 
 `
-- You can use Live trace tool to see the messages received and troubleshoot
-- You can use metric charts
+You can use Live trace tool to see the messages received and troubleshoot
+You can use metric charts
 `
 
 * Cost?
 
 `
-- Need to check
+Need to check
 `
 
 * Limitations & alternatives
 
 `
-- It's a regional service
-- No guarantee of delivery of message
+It's a regional service
+No guarantee of delivery of message
 `
 
 * Link of github project tutorial
