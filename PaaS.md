@@ -52,17 +52,24 @@ You can use metric charts
 `
 
 * Cost?
+
 `Need to check`
 
 * Factors responsible for increasing the cost?
-`Scale Units'
 
-* Limitations & alternatives
+`Scale Units`
 
-`
-It's a regional service
-No guarantee of delivery of message
-`
+* Limitations 
+
+`It's a regional service`<br>
+`No guarantee of delivery of message`
+
+* Alternatives
+
+`SignalR Azure service`<br>
+`Alby`<br>
+`Pusher`<br>
+`Socket.IO`<br>
 
 * Link of github project tutorial
 
