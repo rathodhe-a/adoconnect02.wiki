@@ -1,12 +1,12 @@
 # Learning path
 
 ## Architecture 
-* 1. Existing frameworks  
-* 1. HA options  
-* 1. Review design documents 
-* 1. Review the list of strategies 
-* 1. Security areas & list of standard tools 
-* 1. What are the factors to be considered during design 
+* Existing frameworks  
+* HA options  
+* Review design documents 
+* Review the list of strategies 
+* Security areas & list of standard tools 
+* What are the factors to be considered during design 
 
 ## Authentication & enterprise apps 
 * Integrating EA apps like servicenow 
