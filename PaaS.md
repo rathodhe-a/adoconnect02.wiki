@@ -22,12 +22,10 @@ http works on request -> response model and for each request new connection need
 
 * Use cases?
 
-`
-Chat applications
-IoT applications
-Real time broadcasting
-Stock market app & data streaming
-`
+`Chat applications`<br>
+`IoT applications`<br>
+`Real time broadcasting`<br>
+`Stock market app & data streaming`<br>
 
 * High availability?
 
@@ -43,8 +41,8 @@ Since it's a PaaS service, it can be recreated with the same name if deleted. Ho
 
 * How to check the logs?
 
-`
-`
+`Diagnostics settings can be enabled to send the logs to LAW ` <br>
+`You can use Live trace tool to see the messages received and troubleshoot`
 
 * Monitoring?
 
