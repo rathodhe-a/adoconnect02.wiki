@@ -43,6 +43,8 @@
 * Various languages azure supports in paas 
 * Versions supported by azure 
 
+## SLA of well known azure services
+
 ## Azure services
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
