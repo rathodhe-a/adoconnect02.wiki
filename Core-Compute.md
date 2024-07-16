@@ -10,9 +10,15 @@ What is the eviction policy?
 How to monitor these VMs?
 
 How to backup these VMs?
+will the spot VM be restarted automatically after eviction in azure?
+Ans: No, we have to either manually restart it or write some automation script.
 
 What are the use cases?
-
+* Batch Processing
+* Dev/Test Environments
+* High-Performance Computing (HPC)
+* Containerized Workloads
+* Large-Scale Testing
 ![image](https://github.com/user-attachments/assets/46f8f919-d0c1-4a87-8e5a-5a2a9dc10e11)
 
 
