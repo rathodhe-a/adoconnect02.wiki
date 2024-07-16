@@ -1,11 +1,13 @@
 ## Azure Web PubSub
 
 * What is the service?
+`
 Azure web pubsub service provides web socket connections for the real time communication. Web socket connections are duplex connections where both client and server can initiate the requests, e.g. chat application. This is good for the usage as general websocket service unlike SignalR which is mostly used for .Net based application due to the presence of native signalR libraries.
-
+`
 * How it's different from http service?
+`
 http works on request -> response model and for each request new connection needs to be established (Too many connections need to be established for real time chat application) & only client can initiate the request unlike web pubsub.
-
+`
 * How it works?
 You create the pubsub service in azure
 Write a code to subscribe the content from the pubsub service (You can send back the message too)->Replace the connection string.
