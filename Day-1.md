@@ -1,7 +1,7 @@
 # Core Network
 
 ## Azure Communications Gateway
-  1. Get a free trial subscription
+  1. Write somthing
 
 # Core Compute
 
