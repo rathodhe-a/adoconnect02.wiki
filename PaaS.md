@@ -52,10 +52,10 @@ You can use metric charts
 `
 
 * Cost?
+`Need to check`
 
-`
-Need to check
-`
+* Factors responsible for increasing the cost?
+`Scale Units'
 
 * Limitations & alternatives
 
