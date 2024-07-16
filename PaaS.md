@@ -13,12 +13,12 @@ http works on request -> response model and for each request new connection need
 `
 
 * How it works?
-
+`
 You create the pubsub service in azure <br>
 Write a code to subscribe the content from the pubsub service (You can send back the message too)->Replace the connection string. <br>
 Write a code to publish the content on pubsub service ->Replace the connection string. <br>
 Try running the subscribe and then publish code and you should be able to receive the content to and fro. <br>
-
+`
 
 * Use cases?
 
