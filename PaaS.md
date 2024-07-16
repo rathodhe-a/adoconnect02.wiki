@@ -10,6 +10,8 @@
 
 * How Backup is managed?
 
+* How to check the logs?
+
 * Monitoring?
 
 * Cost?
